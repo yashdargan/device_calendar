@@ -25,7 +25,7 @@ apply plugin: 'com.android.library'
 apply plugin: 'kotlin-android'
 
 android {
-   namespace 'com.builttoroam.device_calendar' 
+   namespace 'com.junqi.device_calendar' 
    compileSdkVersion 33
 
     sourceSets {
